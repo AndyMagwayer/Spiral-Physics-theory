@@ -1,4 +1,13 @@
 # Spiral-Physics-theory
+
+## Spiral Physics Visualisation
+
+A browser companion to the acoustics text below, with a paper panel and an audio toggle in the toolbar.
+
+Open the page with sound off first. The toggle changes the demo’s audio; it is separate from the written abstract.
+
+**Project files:** [index.html](./index.html) · [script.js](./script.js) · [main.css](./main.css)
+
 ![Brain](https://github.com/AndyMagwayer/Spiral-Physics-theory/blob/main/Periodic%20Spiral%2011.jpg)
 
 
